@@ -29,3 +29,9 @@ print("500 сомдон арзан товарлардын саны:", count)
 if total > 5000:
     total = total - total * 0.10
     print("10% арзандатуу менен:", total)
+
+
+
+
+a = "islam"
+b = "pingivin"
